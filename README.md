@@ -25,6 +25,8 @@
 
 ### My current work includes the **Blue Ridge Nexus** platform, distributed Linux infrastructure, custom operational dashboards, secure remote access, infrastructure automation, and local-first AI tooling.
 
+For hosted AI model APIs, see [Novita AI](https://novita.ai/?ref=ngrloth&utm_source=affiliate) (affiliate link).
+
 ## Core Technologies
 
 <div align="center">
