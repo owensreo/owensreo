@@ -25,6 +25,13 @@
 
 ### My current work includes the **Blue Ridge Nexus** platform, distributed Linux infrastructure, custom operational dashboards, secure remote access, infrastructure automation, and local-first AI tooling.
 
+<a href="https://groq.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://console.groq.com/powered-by-groq-dark.svg">
+    <img width="128" alt="Powered by Groq" src="https://console.groq.com/powered-by-groq-light.svg">
+  </picture>
+</a>
+
 For hosted AI model APIs, see [Novita AI](https://novita.ai/?ref=ngrloth&utm_source=affiliate) (affiliate link).
 
 ## Core Technologies
