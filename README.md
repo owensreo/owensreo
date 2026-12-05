@@ -32,7 +32,15 @@
   </picture>
 </a>
 
-For hosted AI model APIs, see [Novita AI](https://novita.ai/?ref=ngrloth&utm_source=affiliate) (affiliate link).
+<p>
+  <a href="https://novita.ai/?ref=ngrloth&amp;utm_source=affiliate">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://novita.ai/logo/white-logo.svg">
+      <img width="112" alt="Novita AI" src="https://novita.ai/logo/logo.svg">
+    </picture>
+  </a><br>
+  Affiliate link. I may earn a commission.
+</p>
 
 ## Core Technologies
 
