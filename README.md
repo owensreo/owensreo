@@ -11,9 +11,9 @@
 ### Building practical, secure, and maintainable infrastructure for small and midsize businesses across the Upstate of South Carolina.
 
 [![Blue Ridge Systems](https://img.shields.io/badge/Blue%20Ridge-Systems%20Consulting-2563EB?style=for-the-badge)](https://blueridgesystems.us)
-[![Schedule an Intro Call](https://img.shields.io/badge/Schedule-Intro%20Call-0891B2?style=for-the-badge)](https://meet.blueridgesystems.us)
+[![Schedule an Intro Call](https://img.shields.io/badge/Schedule-Intro%20Call-0891B2?style=for-the-badge)](https://blueridgesystems.us/meet/)
 
-[![Blue Ridge Nexus](https://img.shields.io/badge/Explore-Blue%20Ridge%20Nexus-7C3AED?style=for-the-badge)](https://nexus.blueridgesystems.us)
+[![Blue Ridge Nexus](https://img.shields.io/badge/Explore-Blue%20Ridge%20Nexus-7C3AED?style=for-the-badge)](https://blueridgesystems.us/nexus/)
 
 </div>
 
@@ -92,13 +92,13 @@
 <tr>
 <td width="50%" valign="top">
 
-### [macOS Scripts](https://github.com/owensreo/MacOS-Scripts)
+### [macOS Scripts](https://github.com/Blue-Ridge-Systems-Consulting/MacOS-Scripts)
 ### Conservative performance and usability tuning for Apple Silicon and older Intel Macs, with backup and restoration workflows.
 
 </td>
 <td width="50%" valign="top">
 
-### [Raspberry Pi 5](https://github.com/owensreo/raspberry-pi-5)
+### [Raspberry Pi 5](https://github.com/Blue-Ridge-Systems-Consulting/raspberry-pi-5)
 ### Practical Raspberry Pi 5 infrastructure work built around enterprise Linux and real operational use.
 
 </td>
@@ -106,7 +106,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### [Windows Maintenance](https://github.com/owensreo/blue-ridge-windows-maintenance)
+### [Windows Maintenance](https://github.com/Blue-Ridge-Systems-Consulting/blue-ridge-windows-maintenance)
 ### Windows administration and maintenance tooling designed for repeatable support workflows.
 
 </td>
@@ -179,8 +179,8 @@
 ### Blue Ridge Systems Consulting helps businesses simplify infrastructure, improve secure remote access, modernize systems, and gain better visibility into daily operations.
 
 [![Website](https://img.shields.io/badge/Visit-Blue%20Ridge%20Systems-2563EB?style=for-the-badge)](https://blueridgesystems.us)
-[![Schedule](https://img.shields.io/badge/Schedule-Intro%20Call-0891B2?style=for-the-badge)](https://meet.blueridgesystems.us)
-[![Nexus](https://img.shields.io/badge/Explore-Blue%20Ridge%20Nexus-7C3AED?style=for-the-badge)](https://nexus.blueridgesystems.us)
+[![Schedule](https://img.shields.io/badge/Schedule-Intro%20Call-0891B2?style=for-the-badge)](https://blueridgesystems.us/meet/)
+[![Nexus](https://img.shields.io/badge/Explore-Blue%20Ridge%20Nexus-7C3AED?style=for-the-badge)](https://blueridgesystems.us/nexus/)
 
 ### **Serving the Upstate of South Carolina**
 
